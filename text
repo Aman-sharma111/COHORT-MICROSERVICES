@@ -1,0 +1,39 @@
+MARKET PLACE 
+
+auth service - use for authntication purpose like - login,sign in and for password purpose
+
+product service - is use for if any query are come then it check the query and give the proper response of the query means request and response. isem ye hai ki humne product create kiya or usse phit hum us product ko kaise show karenge or koi request aai product find karne ki phir usse kaise respose denge ye sara kaam product service ka rahega,
+
+cart service - this is use for our favourite buy itmes mtlb hume jo item buy karne hai vo isme rahenge.
+
+
+order service - isme ye hai ki order kisne kiya order shift hua ki nhi or order dispatch hua ki nhi or order ki payment hui ki nhi or payment hui bhi to kaise hui ye sari chize order service dekh ti hai.
+
+
+payment service - payment kai sare task payment service dekhti hai.
+
+
+seller service - kis seller kitni sell ki hai or kitna material pada hai. 
+
+Notification service - Notification services like - otp, alerts and order tracking.
+
+Message broker - Rabbit MQ
+
+AI Buddy Service
+
+There are two types of communication between these 7 microservices and message broker and ai buddy
+
+1.syncronous communication.
+2.Asyncronous communication.
+
+THESE ALL ARE MICROSERVICES 
+
+
+
+some packages we must download :-
+
+npm i express mongoose dotenv cookie-parser bcrypt jsonwebtoken 
+
+
+tdd = test drivin development.
+
